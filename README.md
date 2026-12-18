@@ -1,11 +1,11 @@
 <div align="center">
 
-<a href="https://achyuth45.github.io/"><img src="./portfolio-banner.svg" width="100%" alt="Achyuth Chandanapu — Software engineering portfolio. Open the live site."></a>
+<a href="https://achyuth45.github.io/PORTFOLIO/"><img src="./portfolio-banner.svg" width="100%" alt="Achyuth Chandanapu — Software engineering portfolio. Open the live site."></a>
 
 ### Aspiring Software Engineer · India · Open to entry-level roles
 
-[![Live portfolio](https://img.shields.io/badge/Live_portfolio-6246D8?style=for-the-badge&logo=githubpages&logoColor=white)](https://achyuth45.github.io/)
-[![Resume](https://img.shields.io/badge/R%C3%A9sum%C3%A9-20233A?style=for-the-badge&logo=files&logoColor=white)](https://achyuth45.github.io/Achyuth-Chandanapu-Resume.pdf)
+[![Live portfolio](https://img.shields.io/badge/Live_portfolio-6246D8?style=for-the-badge&logo=githubpages&logoColor=white)](https://achyuth45.github.io/PORTFOLIO/)
+[![Resume](https://img.shields.io/badge/R%C3%A9sum%C3%A9-20233A?style=for-the-badge&logo=files&logoColor=white)](https://achyuth45.github.io/PORTFOLIO/Achyuth-Chandanapu-Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/achyuth-chandanapu-653a81371/)
 [![Email](https://img.shields.io/badge/Email_me-B73553?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chandanapuachyuth@gmail.com)
 
@@ -26,41 +26,41 @@ achyuth = {
 }
 ```
 
-[Education and experience](https://achyuth45.github.io/about/) · [Training certificate](https://achyuth45.github.io/Achyuth-Codegnan-Certificate.png) · [GitHub profile](https://github.com/Achyuth45)
+[Education and experience](https://achyuth45.github.io/PORTFOLIO/about/) · [Training certificate](https://achyuth45.github.io/PORTFOLIO/Achyuth-Codegnan-Certificate.png) · [GitHub profile](https://github.com/Achyuth45)
 
 ## Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://achyuth45.github.io/projects/smartcart/"><img src="./projects/smartcart-960.webp" alt="SmartCart shopping trolley" width="100%"></a>
+<a href="https://achyuth45.github.io/PORTFOLIO/projects/smartcart/"><img src="./projects/smartcart-960.webp" alt="SmartCart shopping trolley" width="100%"></a>
 <h3>SmartCart</h3>
 <p>I built four connected workflows for accounts, shopping carts, orders and administration, with Razorpay handling checkout.</p>
 <p><strong>React · Flask · MySQL · Razorpay</strong></p>
-<a href="https://achyuth45.github.io/projects/smartcart/">Case study ↗</a> · <a href="https://github.com/Achyuth45/Flask-Ecommerce-App">Source code</a>
+<a href="https://achyuth45.github.io/PORTFOLIO/projects/smartcart/">Case study ↗</a> · <a href="https://github.com/Achyuth45/Flask-Ecommerce-App">Source code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://achyuth45.github.io/projects/benchmark/"><img src="./projects/benchmark-960.webp" alt="Connected nodes in a graph" width="100%"></a>
+<a href="https://achyuth45.github.io/PORTFOLIO/projects/benchmark/"><img src="./projects/benchmark-960.webp" alt="Connected nodes in a graph" width="100%"></a>
 <h3>Cloud Graph Benchmark Suite</h3>
 <p>I compared five cloud graph databases on the same email network, measuring point lookups and multi-hop traversals.</p>
 <p><strong>Python · Graph databases · SNAP</strong></p>
-<a href="https://achyuth45.github.io/projects/benchmark/">Case study ↗</a> · <a href="https://github.com/Achyuth45/graph-cloud-benchmark-suite">Results and code</a>
+<a href="https://achyuth45.github.io/PORTFOLIO/projects/benchmark/">Case study ↗</a> · <a href="https://github.com/Achyuth45/graph-cloud-benchmark-suite">Results and code</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://achyuth45.github.io/projects/code-analysis/"><img src="./projects/code-analysis-960.webp" alt="Security shield over a processor" width="100%"></a>
+<a href="https://achyuth45.github.io/PORTFOLIO/projects/code-analysis/"><img src="./projects/code-analysis-960.webp" alt="Security shield over a processor" width="100%"></a>
 <h3>AI-Based Code Analysis</h3>
 <p>I used Joern to represent programs as graphs and explored how reinforcement learning and search could flag potential vulnerabilities.</p>
 <p><strong>Python · Joern · PPO · A* search</strong></p>
-<a href="https://achyuth45.github.io/projects/code-analysis/">Case study ↗</a> · <a href="https://github.com/Achyuth45/Major_Project">Source code</a>
+<a href="https://achyuth45.github.io/PORTFOLIO/projects/code-analysis/">Case study ↗</a> · <a href="https://github.com/Achyuth45/Major_Project">Source code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://achyuth45.github.io/projects/snake/"><img src="./projects/snake-960.webp" alt="Blue handheld console displaying Snake" width="100%"></a>
+<a href="https://achyuth45.github.io/PORTFOLIO/projects/snake/"><img src="./projects/snake-960.webp" alt="Blue handheld console displaying Snake" width="100%"></a>
 <h3>Snake Game</h3>
 <p>I turned movement, collisions and growth into a playable Python game. The interactive build notes show what happens to the tail when the snake eats.</p>
 <p><strong>Python · Game logic</strong></p>
-<a href="https://achyuth45.github.io/projects/snake/">Case study ↗</a> · <a href="https://github.com/Achyuth45/Snake_game">Source code</a>
+<a href="https://achyuth45.github.io/PORTFOLIO/projects/snake/">Case study ↗</a> · <a href="https://github.com/Achyuth45/Snake_game">Source code</a>
 </td>
 </tr>
 </table>
@@ -103,9 +103,9 @@ These timings reflect the specific cloud instances and network conditions in my 
 [![Vite](https://img.shields.io/badge/Vite-603BBD?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-075985?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-- **[Projects](https://achyuth45.github.io/projects/)** — Filter by discipline, open a case study and follow its repository link. Responsive WebP covers let the browser choose an appropriate image size.
-- **[Journey](https://achyuth45.github.io/journey/)** — Change a graph’s connections, move the snake one step at a time or experiment with password length.
-- **[About](https://achyuth45.github.io/about/)** — Explore my training, education and filterable tech stack. The animated headings respect reduced-motion preferences.
+- **[Projects](https://achyuth45.github.io/PORTFOLIO/projects/)** — Filter by discipline, open a case study and follow its repository link. Responsive WebP covers let the browser choose an appropriate image size.
+- **[Journey](https://achyuth45.github.io/PORTFOLIO/journey/)** — Change a graph’s connections, move the snake one step at a time or experiment with password length.
+- **[About](https://achyuth45.github.io/PORTFOLIO/about/)** — Explore my training, education and filterable tech stack. The animated headings respect reduced-motion preferences.
 
 <details>
 <summary><strong>How I publish the site</strong></summary>
@@ -130,6 +130,6 @@ Vite generates an HTML entry point for each route so a direct link to a project 
 
 I’m looking for my first software engineering role, especially on a team working with Python, React or data-intensive applications.
 
-**[Explore my portfolio](https://achyuth45.github.io/) · [Download my résumé](https://achyuth45.github.io/Achyuth-Chandanapu-Resume.pdf) · [Get in touch](mailto:chandanapuachyuth@gmail.com)**
+**[Explore my portfolio](https://achyuth45.github.io/PORTFOLIO/) · [Download my résumé](https://achyuth45.github.io/PORTFOLIO/Achyuth-Chandanapu-Resume.pdf) · [Get in touch](mailto:chandanapuachyuth@gmail.com)**
 
 </div>
