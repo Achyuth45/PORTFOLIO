@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 335" width="1200" height="335" role="img" aria-labelledby="title desc">
+  <title id="title">Achyuth Chandanapu — Software engineering portfolio</title>
+  <desc id="desc">A violet and pink wave sweeps under a floating code symbol and orbiting nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#100f23"/><stop offset=".56" stop-color="#23184e"/><stop offset="1" stop-color="#4a24ab"/>
+    </linearGradient>
+    <linearGradient id="wave">
+      <stop stop-color="#7656ff"/><stop offset=".63" stop-color="#bd6af4"/><stop offset="1" stop-color="#ff9fdf"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".15"/></pattern>
+    <style>
+      text { font-family: "DejaVu Sans", Arial, sans-serif; }
+      @media (prefers-reduced-motion: no-preference) {
+        .float {animation: drift 5s ease-in-out infinite alternate}
+        .orbit {transform-origin: 971px 149px; animation: turn 32s linear infinite}
+        .cursor {animation: blink 1.2s steps(2,end) 4}
+      }
+      @keyframes drift {to {transform: translateY(-9px)}}
+      @keyframes turn {to {transform: rotate(360deg)}}
+      @keyframes blink {50% {opacity:0}}
+    </style>
+  </defs>
+  <rect width="1200" height="335" fill="url(#bg)"/>
+  <rect width="1200" height="335" fill="url(#dots)"/>
+  <path d="M0 251 Q240 206 573 270 T1200 212 V335 H0Z" fill="#815bfb" opacity=".29"/>
+  <path d="M0 310 C300 200 588 385 900 280 S1120 260 1200 235 V335 H0Z" fill="url(#wave)" opacity=".8"/>
+  <path d="M0 282 C318 190 785 427 1200 250 V335 H0Z" fill="#0d1026"/>
+  <g fill="none" stroke="#dacdff">
+    <g class="orbit">
+      <circle cx="971" cy="149" r="111" stroke-dasharray="3 8" opacity=".6"/>
+      <circle cx="971" cy="38" r="7" fill="#e1ff96" stroke="none"/>
+      <circle cx="971" cy="260" r="5" fill="#ff9fdf" stroke="none"/>
+    </g>
+    <ellipse cx="971" cy="149" rx="173" ry="65" transform="rotate(-28 971 149)" opacity=".65"/>
+    <ellipse cx="971" cy="149" rx="173" ry="65" transform="rotate(28 971 149)" opacity=".4"/>
+    <g class="float">
+      <rect x="893" y="71" width="156" height="156" rx="40" fill="#21174e" stroke="url(#wave)" stroke-width="3" transform="rotate(-9 971 149)"/>
+      <path d="M939 124l-25 25 25 25m64-50 25 25-25 25" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M981 111l-20 76" stroke="#e1ff96" stroke-width="10" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="translate(60 0)">
+    <text y="82" fill="#e1ff96" font-size="18" font-weight="700" letter-spacing="4">SOFTWARE ENGINEERING</text>
+    <text y="164" fill="#fff" font-size="58" font-weight="700" letter-spacing="-2">Achyuth Chandanapu</text>
+    <text y="215" fill="#e8dfff" font-size="26">Full-stack development  /  Python  /  AI &amp; ML</text>
+    <path class="cursor" d="M587 219h18" stroke="#ff9fdf" stroke-width="4"/>
+  </g>
+</svg>
